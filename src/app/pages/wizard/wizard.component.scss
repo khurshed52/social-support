@@ -1,0 +1,17 @@
+.app-shell nz-card {
+  padding: 0px;
+  margin-bottom: 16px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.actions {
+  margin-top: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+.required { color: #d00; }

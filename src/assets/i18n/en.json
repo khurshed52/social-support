@@ -1,0 +1,66 @@
+{
+  "STEPS": {
+    "PERSONAL": "Personal",
+    "FAMILY_FINANCIAL": "Family & Financial",
+    "SITUATIONS": "Situations"
+  },
+  "PERSONAL_INFORMATION": "Personal Information",
+  "NAME": "Name",
+  "NAME_PLACEHOLDER": "Full name",
+  "EMAIL": "Email",
+  "EMAIL_PLACEHOLDER": "Email",
+  "PHONE": "Phone",
+  "PHONE_PLACEHOLDER": "Phone",
+  "NATIONAL_ID": "National ID",
+  "NATIONAL_ID_PLACEHOLDER": "National ID",
+  "DOB": "Date of Birth",
+  "DOB_PLACEHOLDER": "Select date",
+  "GENDER": "Gender",
+  "GENDER_PLACEHOLDER": "Select gender",
+  "GENDER_OPTIONS": {
+    "MALE": "Male",
+    "FEMALE": "Female",
+    "OTHER": "Other"
+  },
+
+  "MARITAL_OPTIONS": {
+    "SINGLE": "Single",
+    "MARRIED": "Married"
+  },
+
+  "EMPLOYE_OPTIONS": {
+    "EMPLOYED": "Employed",
+    "UNEMPLOYED": "Unemployed",
+    "STUDENT": "Student",
+    "RETIRED": "Retired",
+    "OTHER": "Other"
+  },
+
+  "ADDRESS": "Address",
+  "ADDRESS_PLACEHOLDER": "Address",
+  "CITY": "City",
+  "CITY_PLACEHOLDER": "City",
+  "STATE": "State",
+  "STATE_PLACEHOLDER": "State",
+  "COUNTRY": "Country",
+  "COUNTRY_PLACEHOLDER": "Country",
+  "MARITAL_STATUS": "Marital Status",
+  "MARITAL_STATUS_PLACEHOLDER": "Marital Status",
+  "DEPENDENTS": "Dependents",
+  "DEPENDENTS_PLACEHOLDER": "Number of Dependents",
+  "EMPLOYMENT_STATUS": "Employment Status",
+  "EMPLOYMENT_STATUS_PLACEHOLDER": "Employment Status",
+  "MONTHLY_INCOME": "Monthly Income",
+  "MONTHLY_INCOME_PLACEHOLDER": "Monthly Income",
+  "HOUSING_STATUS": "Housing Status",
+  "HOUSING_STATUS_PLACEHOLDER": "Housing Status",
+  "CURRENT_FINANCIAL_SITUATION": "Current Financial Situation",
+  "EMPLOYMENT_CIRCUMSTANCES": "Employment Circumstances",
+  "REASON_FOR_APPLYING": "Reason for Applying",
+  "HELP_ME_WRITE": "Help me write",
+  "WRITE_HERE": "Write here",
+  "SAVE": "Save",
+  "NEXT": "Next",
+  "BACK": "Back",
+  "SUBMIT": "Submit"
+}

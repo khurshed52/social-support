@@ -1,0 +1,10 @@
+<div class="lang-toggle">
+  <button class="lang-btn" nz-button (click)="switchLanguage('en')" [nzType]="currentLang === 'en' ? 'primary' : 'default'">
+    English
+  </button>
+  <button class="lang-btn" nz-button (click)="switchLanguage('ar')" [nzType]="currentLang === 'ar' ? 'primary' : 'default'">
+    العربية
+  </button>
+</div>
+
+<router-outlet></router-outlet>

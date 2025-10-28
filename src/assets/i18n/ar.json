@@ -1,0 +1,65 @@
+{
+  "STEPS": {
+    "PERSONAL": "الشخصية",
+    "FAMILY_FINANCIAL": "العائلة والمالية",
+    "SITUATIONS": "الوضعيات"
+  },
+  "PERSONAL_INFORMATION": "المعلومات الشخصية",
+  "NAME": "الاسم",
+  "NAME_PLACEHOLDER": "الاسم الكامل",
+  "EMAIL": "البريد الإلكتروني",
+  "EMAIL_PLACEHOLDER": "البريد الإلكتروني",
+  "PHONE": "رقم الهاتف",
+  "PHONE_PLACEHOLDER": "رقم الهاتف",
+  "NATIONAL_ID": "الرقم الوطني",
+  "NATIONAL_ID_PLACEHOLDER": "الرقم الوطني",
+  "DOB": "تاريخ الميلاد",
+  "DOB_PLACEHOLDER": "اختر التاريخ",
+  "GENDER": "الجنس",
+  "GENDER_PLACEHOLDER": "اختر الجنس",
+  "GENDER_OPTIONS": {
+    "MALE": "ذكر",
+    "FEMALE": "أنثى",
+    "OTHER": "أخرى"
+  },
+  "MARITAL_OPTIONS": {
+    "SINGLE": "أعزب",
+    "MARRIED": "متزوج"
+  },
+
+  "EMPLOYE_OPTIONS": {
+    "EMPLOYED": "موظف",
+    "UNEMPLOYED": "غير موظف",
+    "STUDENT": "طالب",
+    "RETIRED": "متقاعد",
+    "OTHER": "آخر"
+  },
+
+  "ADDRESS": "العنوان",
+  "ADDRESS_PLACEHOLDER": "العنوان",
+  "CITY": "المدينة",
+  "CITY_PLACEHOLDER": "المدينة",
+  "STATE": "الولاية",
+  "STATE_PLACEHOLDER": "الولاية",
+  "COUNTRY": "الدولة",
+  "COUNTRY_PLACEHOLDER": "الدولة",
+  "MARITAL_STATUS": "الحالة الاجتماعية",
+  "MARITAL_STATUS_PLACEHOLDER": "الحالة الاجتماعية",
+  "DEPENDENTS": "المعالين",
+  "DEPENDENTS_PLACEHOLDER": "عدد المعالين",
+  "EMPLOYMENT_STATUS": "الحالة الوظيفية",
+  "EMPLOYMENT_STATUS_PLACEHOLDER": "الحالة الوظيفية",
+  "MONTHLY_INCOME": "الدخل الشهري",
+  "MONTHLY_INCOME_PLACEHOLDER": "الدخل الشهري",
+  "HOUSING_STATUS": "الحالة السكنية",
+  "HOUSING_STATUS_PLACEHOLDER": "الحالة السكنية",
+  "CURRENT_FINANCIAL_SITUATION": "الوضع المالي الحالي",
+  "EMPLOYMENT_CIRCUMSTANCES": "الوضع الوظيفي",
+  "REASON_FOR_APPLYING": "سبب التقديم",
+  "HELP_ME_WRITE": "ساعدني في الكتابة",
+  "WRITE_HERE": "اكتب هنا",
+  "SAVE": "حفظ",
+  "NEXT": "التالي",
+  "BACK": "العودة",
+  "SUBMIT": "إرسال"
+}

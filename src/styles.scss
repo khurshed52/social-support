@@ -1,0 +1,179 @@
+@import "~ng-zorro-antd/ng-zorro-antd.min.css";
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@100..900&display=swap');
+:root {
+  --primary-color: #92722A;
+}
+
+body {
+  font-family: "Merriweather", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background: #f5f7fb;
+  margin: 0;
+  padding: 5px;
+}
+
+.app-shell {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.register-form {
+ .ant-input, .ant-picker{
+    height: 40px;
+    border: 1px solid #748597;
+    border-radius: 8px;
+    letter-spacing: 0.14px;
+    padding: 15px;
+}
+.ant-select-single:not(.ant-select-customize-input) .ant-select-selector {
+    width: 100%;
+    height: 40px;
+    padding: 5px 11px;
+    border-radius: 8px !important;
+    border: 1px solid #748597 !important;
+}
+}
+
+.register-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+nz-card {
+  margin-bottom: 24px;
+}
+
+.actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.ant-btn-primary{
+    background: #92722A 0 0 no-repeat padding-box;
+    color: #ffffff;
+    font-size: 14px;
+    transition: 0.3s ease-in-out;
+    background-size: 200% auto;
+    box-shadow: none !important;
+    border-radius: 10px;
+    font-weight: 600;
+    height: 40px;
+    border: none;
+    width: 150px;
+}
+
+
+.save-btn {
+    background: #FFFFFF 0 0 no-repeat padding-box;
+    border: 1px solid #92722A;
+    box-shadow: none !important;
+    border-radius: 10px;
+    font-weight: 600;
+    height: 40px;
+    width: 150px;
+    color: #92722A;
+    font-size: 14px;
+    transition: 0.3s ease-in-out;
+}
+
+textarea.ant-input {
+      height: 100px !important;
+}
+
+.ant-card-body {
+  padding: 12px;
+}
+
+.ant-card-head {
+   min-height: 20px;
+}
+
+.ant-card-head-title {
+  padding: 10px 0;
+  font-weight: 700;
+}
+
+.ant-steps-item-process>.ant-steps-item-container>.ant-steps-item-icon {
+      background: #92722a;
+}
+
+.ant-steps-item-process .ant-steps-item-icon {
+  border-color: #92722a;
+}
+
+.ant-steps-item-finish .ant-steps-item-icon {
+      border-color: #92722a;
+}
+
+.anticon{
+      color: #91712a;
+}
+
+.ant-steps-item-finish>.ant-steps-item-container>.ant-steps-item-content>.ant-steps-item-title:after, .ant-btn-primary:active {
+  background: #91712a !important;
+}
+
+.lang-btn {
+  width: 100px;
+}
+
+.lang-toggle {
+  .ant-btn {
+    font-size: 14px;
+    transition: .3s ease-in-out;
+    background-size: 200% auto;
+    box-shadow: none !important;
+    border-radius: 10px;
+    font-weight: 600;
+    height: 40px;
+    border: none;
+  }
+}
+
+.ant-btn-link {
+  color: #92722a;
+}
+
+// arabic layout css start from here
+
+body[dir='rtl'] {
+  direction: rtl;
+  text-align: right;
+  font-family: "Noto Kufi Arabic", sans-serif;
+  .ant-form-item-label{
+    text-align: right !important;
+  }
+
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+  }
+
+  .ant-steps-item-title:after {
+        right: 112%;
+        left:  inherit !important;
+  }
+}
+
+.lang-toggle {
+  text-align: right;
+  padding: 10px;
+  button {
+    margin-left: 5px;
+  }
+}
+
+/* Mobile devices (phones, max-width: 767px) */
+@media only screen and (max-width: 767px) {
+  .ant-steps-item-title {
+    font-size: 13px;
+  }
+  .ant-steps-horizontal:not(.ant-steps-label-vertical) .ant-steps-item {
+    padding-left: 0px;
+  }
+}

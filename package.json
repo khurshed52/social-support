@@ -1,0 +1,39 @@
+{
+  "name": "social-support-app",
+  "version": "0.0.1",
+  "private": true,
+  "author": {
+    "name": "khurshed",
+    "email": "khurshedkhan52@gmail.com"
+  },
+  "scripts": {
+    "start": "ng serve --port 4400 --open",
+    "build": "ng build --configuration production",
+    "test": "ng test"
+  },
+  "dependencies": {
+    "@angular/animations": "^16.0.0",
+    "@angular/common": "^16.0.0",
+    "@angular/compiler": "^16.0.0",
+    "@angular/core": "^16.0.0",
+    "@angular/forms": "^16.0.0",
+    "@angular/platform-browser": "^16.0.0",
+    "@angular/platform-browser-dynamic": "^16.0.0",
+    "@angular/router": "^16.0.0",
+    "@ctrl/tinycolor": "^4.2.0",
+    "@ngx-translate/core": "^14.0.0",
+    "@ngx-translate/http-loader": "^7.0.0",
+    "axios": "^1.4.0",
+    "ng-zorro-antd": "^16.0.0",
+    "ngx-countries-dropdown": "^1.0.51",
+    "rxjs": "~7.8.0",
+    "zone.js": "~0.12.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^16.2.16",
+    "@angular/cli": "^16.0.0",
+    "@angular/compiler-cli": "^16.0.0",
+    "@types/node": "^18.19.130",
+    "typescript": "~5.1.0"
+  }
+}

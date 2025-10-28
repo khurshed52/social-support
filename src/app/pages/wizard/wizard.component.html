@@ -1,0 +1,377 @@
+<div class="app-shell">
+  <nz-steps
+    [nzCurrent]="stepIndex"
+    nzLabelPlacement="horizontal"
+    style="margin-bottom: 24px"
+  >
+    <nz-step *ngFor="let s of steps" [nzTitle]="s | translate"></nz-step>
+  </nz-steps>
+
+  <!-- Personal Form -->
+  <form
+    [formGroup]="personalForm"
+    *ngIf="stepIndex === 0"
+    (ngSubmit)="next()"
+    nz-form
+    aria-label="{{ 'PERSONAL_INFORMATION' | translate }}"
+    class="register-form"
+    nzLayout="vertical"
+  >
+    <nz-card nzTitle="{{ 'PERSONAL_INFORMATION' | translate }}">
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "NAME" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="name"
+            placeholder="{{ 'NAME_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "EMAIL" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="email"
+            placeholder="{{ 'EMAIL_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "PHONE" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="phone"
+            placeholder="{{ 'PHONE_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{
+          "NATIONAL_ID" | translate
+        }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="nationalId"
+            placeholder="{{ 'NATIONAL_ID_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "DOB" | translate }}</nz-form-label>
+        <nz-form-control>
+          <nz-date-picker
+            formControlName="dob"
+            nzPlaceHolder="{{ 'DOB_PLACEHOLDER' | translate }}"
+            style="width: 100%"
+          ></nz-date-picker>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "GENDER" | translate }}</nz-form-label>
+        <nz-form-control>
+          <nz-select
+            formControlName="gender"
+            nzPlaceHolder="{{ 'GENDER_PLACEHOLDER' | translate }}"
+            nzSuffixIcon="caret-down"
+          >
+            <nz-option
+              nzValue="Male"
+              [nzLabel]="'GENDER_OPTIONS.MALE' | translate"
+            ></nz-option>
+            <nz-option
+              nzValue="Female"
+              [nzLabel]="'GENDER_OPTIONS.FEMALE' | translate"
+            ></nz-option>
+            <nz-option
+              nzValue="Other"
+              [nzLabel]="'GENDER_OPTIONS.OTHER' | translate"
+            ></nz-option>
+          </nz-select>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "ADDRESS" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="address"
+            placeholder="{{ 'ADDRESS_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "CITY" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="city"
+            placeholder="{{ 'CITY_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "STATE" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="state"
+            placeholder="{{ 'STATE_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "COUNTRY" | translate }}</nz-form-label>
+        <nz-form-control>
+          <nz-select
+            formControlName="country"
+            nzPlaceHolder="{{ 'COUNTRY_PLACEHOLDER' | translate }}"
+            nzShowSearch
+            nzAllowClear
+            [nzFilterOption]="filterCountry"
+          >
+            <nz-option
+              *ngFor="let country of countries"
+              [nzValue]="country.code"
+              [nzLabel]="country.name"
+            ></nz-option>
+          </nz-select>
+        </nz-form-control>
+      </nz-form-item>
+
+      <div class="actions">
+        <button
+          nz-button
+          nzType="default"
+          class="save-btn"
+          (click)="saveProgress()"
+        >
+          {{ "SAVE" | translate }}
+        </button>
+        <button
+          nz-button
+          nzType="primary"
+          [disabled]="personalForm.invalid"
+          htmlType="submit"
+        >
+          {{ "NEXT" | translate }}
+        </button>
+      </div>
+    </nz-card>
+  </form>
+
+  <!-- Family Form -->
+  <form
+    [formGroup]="familyForm"
+    *ngIf="stepIndex === 1"
+    aria-label="{{ 'STEPS.FAMILY_FINANCIAL' | translate }}"
+    nz-form
+    class="register-form"
+    nzLayout="vertical"
+  >
+    <nz-card>
+      <nz-form-item>
+        <nz-form-label nzRequired>{{
+          "MARITAL_STATUS" | translate
+        }}</nz-form-label>
+        <nz-form-control>
+          <nz-select
+            formControlName="maritalStatus"
+            nzPlaceHolder="{{ 'MARITAL_STATUS_PLACEHOLDER' | translate }}"
+            nzSuffixIcon="caret-down"
+          >
+            <nz-option
+              nzValue="Single"
+              [nzLabel]="'MARITAL_OPTIONS.SINGLE' | translate"
+            ></nz-option>
+            <nz-option
+              nzValue="Married"
+              [nzLabel]="'MARITAL_OPTIONS.MARRIED' | translate"
+            ></nz-option>
+          </nz-select>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{ "DEPENDENTS" | translate }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            type="number"
+            formControlName="dependents"
+            placeholder="{{ 'DEPENDENTS_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{
+          "EMPLOYMENT_STATUS" | translate
+        }}</nz-form-label>
+        <nz-form-control>
+          <nz-select
+            formControlName="employmentStatus"
+            nzPlaceHolder="{{ 'EMPLOYMENT_STATUS_PLACEHOLDER' | translate }}"
+            nzSuffixIcon="caret-down"
+          >
+            <nz-option
+              nzValue="Employed"
+              [nzLabel]="'EMPLOYE_OPTIONS.EMPLOYED' | translate"
+            ></nz-option>
+            <nz-option
+              nzValue="Unemployed"
+              [nzLabel]="'EMPLOYE_OPTIONS.UNEMPLOYED' | translate"
+            >
+            </nz-option>
+            <nz-option
+              nzValue="student"
+              [nzLabel]="'EMPLOYE_OPTIONS.STUDENT' | translate"
+            ></nz-option>
+            <nz-option
+              nzValue="Retired"
+              [nzLabel]="'EMPLOYE_OPTIONS.RETIRED' | translate"
+            ></nz-option>
+              <nz-option
+              nzValue="Other"
+              [nzLabel]="'EMPLOYE_OPTIONS.OTHER' | translate"
+            ></nz-option>
+          </nz-select>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{
+          "MONTHLY_INCOME" | translate
+        }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            type="number"
+            formControlName="monthlyIncome"
+            placeholder="{{ 'MONTHLY_INCOME_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>{{
+          "HOUSING_STATUS" | translate
+        }}</nz-form-label>
+        <nz-form-control>
+          <input
+            nz-input
+            formControlName="housingStatus"
+            placeholder="{{ 'HOUSING_STATUS_PLACEHOLDER' | translate }}"
+          />
+        </nz-form-control>
+      </nz-form-item>
+
+      <div class="actions">
+        <button class="save-btn" (click)="prev()">
+          {{ "BACK" | translate }}
+        </button>
+        <button nz-button nzType="primary" (click)="next()">
+          {{ "NEXT" | translate }}
+        </button>
+      </div>
+    </nz-card>
+  </form>
+
+  <!-- Situations Form -->
+  <form
+    [formGroup]="situationForm"
+    *ngIf="stepIndex === 2"
+    aria-label="{{ 'SITUATIONS' | translate }}"
+    nz-form
+    class="register-form"
+    nzLayout="vertical"
+  >
+    <nz-card nzTitle="{{ 'STEPS.SITUATIONS' | translate }}">
+      <nz-form-item>
+        <nz-form-label nzRequired>
+          {{ "CURRENT_FINANCIAL_SITUATION" | translate }}
+          <button
+            nz-button
+            nzType="link"
+            (click)="helpMeWrite('financialSituation')"
+          >
+            {{ "HELP_ME_WRITE" | translate }}
+          </button>
+        </nz-form-label>
+        <nz-form-control>
+          <textarea
+            formControlName="financialSituation"
+            nz-input
+            placeholder="{{ 'WRITE_HERE' | translate }}"
+          ></textarea>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>
+          {{ "EMPLOYMENT_CIRCUMSTANCES" | translate }}
+          <button
+            nz-button
+            nzType="link"
+            (click)="helpMeWrite('employmentCircumstances')"
+          >
+            {{ "HELP_ME_WRITE" | translate }}
+          </button>
+        </nz-form-label>
+        <nz-form-control>
+          <textarea
+            formControlName="employmentCircumstances"
+            nz-input
+            placeholder="{{ 'WRITE_HERE' | translate }}"
+          ></textarea>
+        </nz-form-control>
+      </nz-form-item>
+
+      <nz-form-item>
+        <nz-form-label nzRequired>
+          {{ "REASON_FOR_APPLYING" | translate }}
+          <button
+            nz-button
+            nzType="link"
+            (click)="helpMeWrite('reasonForApplying')"
+          >
+            {{ "HELP_ME_WRITE" | translate }}
+          </button>
+        </nz-form-label>
+        <nz-form-control>
+          <textarea
+            formControlName="reasonForApplying"
+            nz-input
+            placeholder="{{ 'WRITE_HERE' | translate }}"
+          ></textarea>
+        </nz-form-control>
+      </nz-form-item>
+
+      <div class="actions">
+        <button class="save-btn" nz-button (click)="prev()">
+          {{ "BACK" | translate }}
+        </button>
+        <button
+          nz-button
+          nzType="primary"
+          [nzLoading]="loading"
+          (click)="submit()"
+        >
+          {{ "SUBMIT" | translate }}
+        </button>
+      </div>
+    </nz-card>
+  </form>
+</div>
